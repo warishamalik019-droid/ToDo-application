@@ -1,0 +1,136 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3efff;
+    margin: 0;
+    padding: 30px;
+}
+
+h1 {
+    color: #7041a6;
+    text-align: center;
+}
+
+p {
+    text-align: center;
+    color: #666;
+}
+
+h2 {
+    color: #7041a6;
+}
+
+form {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+input, select, button {
+    padding: 10px;
+    margin: 5px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+}
+
+button {
+    background-color: #8054bd;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #603a96;
+}
+
+div {
+    background-color: white;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 10px;
+}
+
+.task {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.high {
+    color: #e53935;
+    font-weight: bold;
+}
+
+.medium {
+    color: #ef8c20;
+    font-weight: bold;
+}
+
+.low {
+    color: #299b55;
+    font-weight: bold;
+}
+
+.task input:checked + span {
+    text-decoration: line-through;
+    color: gray;
+}
+
+/* Responsive Design */
+
+@media screen and (max-width: 768px) {
+
+    body {
+        padding: 15px;
+    }
+
+    form {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    form input,
+    form select,
+    form button {
+        width: 100%;
+        box-sizing: border-box;
+        margin: 0;
+    }
+
+    .task {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .task button {
+        width: 100%;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+}
+@media screen and (max-width: 480px) {
+    body {
+        padding: 10px;
+    }
+
+    .task {
+        padding: 12px;
+    }
+
+    .task button {
+        width: 100%;
+    }
+}
